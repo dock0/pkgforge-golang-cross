@@ -1,4 +1,4 @@
-FROM ghcr.io/dock0/pkgforge-golang:v1.0.19
+FROM ghcr.io/dock0/pkgforge-golang:v1.0.21
 RUN pacman -S --noconfirm --needed clang cmake python
 
 ENV OSX_CROSS_PATH=/opt/osxcross
